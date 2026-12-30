@@ -1,25 +1,17 @@
-# 🧮 Python Calculator
+# Python Calculator
 
-A simple, fully functional calculator built with Python.  
-Supports basic arithmetic operations and runs directly in the terminal.
+A command-line calculator written in Python 3.
 
----
+## Features
 
-## ✨ Features
-- Addition
-- Subtraction
-- Multiplication
-- Division (with zero division handling)
-- Exponentiation (power)
-- Modulus
+- Addition, subtraction, multiplication, and division
+- Exponentiation and modulus
+- Handles division by zero with an error message
 
----
+## Run
 
-## 🚀 Getting Started
-
-### Prerequisites
-- Python 3.x installed on your system
-
-### Run the Calculator
 ```bash
-python calculator.py
+python3 calculator.py
+```
+
+Choose an operation from the menu, enter two numbers, and read the result in the terminal. No third-party packages are required.
